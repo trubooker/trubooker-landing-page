@@ -9,7 +9,7 @@ export const NavLinks = [
   },
    {
     title: "Blog",
-    path: "https://trubooker-blog-sable.vercel.app/",
+    path: "https://blog.trubooker.com/",
   },
   {
     title: "FAQ",
